@@ -60,6 +60,10 @@ All browser channels share one dedicated browser (CloakBrowser preferred, fallin
 
 The first time a site is used, if the user's Chrome is connected to the OpenCLI extension, that site's login is copied once into the dedicated browser and reused afterwards; only that site is copied and the source browser is untouched. Only when the login has expired or there is no source to copy from does the user run `agent-reach login <channel>` and log in themselves. Refreshing, choosing a source and logging out are in [Sessions](references/sessions.md): read it when the user wants to log in, log out or switch accounts, or on `NEED_LOGIN`.
 
+## Property-video business research
+
+When the user asks to find customers, research prospects, or plan sales for a property walkthrough / real-estate video service, read [Property video sales playbook](references/property_video_sales.md) before researching. Use Agent Reach only for public, read-only discovery and verification. The playbook does not grant permission to contact prospects; Agent Reach cannot send messages, make calls, post, or close deals.
+
 ## Platform notes
 
 - Xiaohongshu read returns text descriptions only; never claim to understand the images or video.
